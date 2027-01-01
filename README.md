@@ -44,3 +44,9 @@ Le test MockMvc vérifie les ressources, les associations, la projection et la r
 ## État de vérification
 
 Voir [RESULTATS.md](RESULTATS.md).
+
+## Capture d'écran
+
+Capture du code source. La compilation et les captures des endpoints restent à vérifier après téléchargement des dépendances.
+
+![Extrait du code source — repository Spring Data REST](screenshots/code-repository.png)

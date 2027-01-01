@@ -1,3 +1,5 @@
-# Captures à réaliser
+# Capture d'écran
 
-Après lancement : /api/comptes, projection, pagination et tri, recherche par type, relation client-compte.
+Capture du code source. La compilation et les captures des endpoints restent à vérifier après téléchargement des dépendances.
+
+![Extrait du code source — repository Spring Data REST](code-repository.png)
